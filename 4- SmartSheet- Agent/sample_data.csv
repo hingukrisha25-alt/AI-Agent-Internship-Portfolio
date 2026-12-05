@@ -1,0 +1,31 @@
+Task_ID,Task_Name,Assigned_To,Start_Date,Due_Date,Status,Priority,Progress_Percentage
+T001,Collect project requirements,Aarav Sharma,2026-09-01,2026-09-10,Completed,High,100
+T002,Design database schema,Priya Patil,2026-09-08,2026-09-20,Completed,High,100
+T003,Create wireframes,Rohan Mehta,2026-09-12,2026-09-25,Completed,Medium,100
+T004,Set up code repository,Sneha Iyer,2026-09-15,2026-09-18,Completed,Low,100
+T005,Develop login page,Aditya Joshi,2026-11-15,2027-06-15,In Progress,High,60
+T006,Build dashboard layout,Neha Kulkarni,2026-11-20,2027-06-30,In Progress,Medium,45
+T007,Write API documentation,Karan Shah,2027-01-05,2027-07-10,Not Started,Low,0
+T008,Prepare test plan,Isha Nair,2027-01-10,2027-07-15,Not Started,Medium,0
+T009,Integrate payment module,Vikram Rao,2026-12-01,2027-08-01,On Hold,Critical,20
+T010,Conduct user survey,Meera Desai,2026-10-01,2026-10-15,Completed,Low,100
+,Update privacy notice,Rahul Verma,2026-11-01,2027-06-01,In Progress,Medium,30
+T012,Optimize database queries,Pooja Singh,2026-11-05,2027-06-20,In Progress,High,50
+T012,Review security settings,Amit Gupta,2026-11-10,2027-06-25,In Progress,Critical,35
+T014,,Divya Menon,2026-11-12,2027-07-05,In Progress,Medium,25
+T015,Create training material,,2027-01-15,2027-07-20,Not Started,Low,0
+T016,Plan release schedule,Sanjay Pillai,2026-11-18,,In Progress,High,15
+T017,Fix report export bug,Anjali Bose,2026-11-01,31-02-2027,In Progress,High,70
+T018,Migrate old records,Deepak Yadav,next Monday,2027-06-18,In Progress,Medium,10
+T019,Submit compliance report,Kavya Reddy,2026-10-01,2026-11-15,In Progress,Critical,80
+T020,Renew software licences,Manish Tiwari,2026-09-20,2026-10-30,Not Started,High,0
+T021,Archive meeting notes,Ritu Saxena,2026-11-25,2027-06-12,Done,Low,90
+T022,Test mobile layout,Nikhil Jain,2026-11-28,2027-06-22,In Progress,Urgent,40
+T023,Load test the server,Shruti Ghosh,2026-11-02,2027-06-28,In Progress,High,130
+T024,Draft newsletter,Varun Kapoor,2026-11-04,2027-07-02,In Progress,Low,-10
+T025,Deploy staging server,Tanvi Bhat,2026-10-05,2026-10-25,Completed,High,85
+T026,Order lab equipment,Harsh Malhotra,2027-01-20,2027-08-10,Not Started,Medium,25
+T027,Organise demo day,Ananya Das,2026-11-30,2027-03-15,In Progress,Medium,55
+T028,Clean up unused files,Yash Chavan,2027-02-01,2027-08-20,Not Started,Low,0
+T029,Evaluate backup tool,Simran Kaur,2026-12-01,2027-05-30,On Hold,Medium,30
+T030,Publish final report,Arjun Nambiar,2027-03-01,2027-09-01,Not Started,High,0

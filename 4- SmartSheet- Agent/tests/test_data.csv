@@ -1,0 +1,16 @@
+Task_ID,Task_Name,Assigned_To,Start_Date,Due_Date,Status,Priority,Progress_Percentage
+A1,Good task,Asha,2026-01-01,2027-01-01,In Progress,High,50
+,No ID,Ben,2026-01-01,2027-01-01,In Progress,Low,10
+A3,,Cara,2026-01-01,2027-01-01,In Progress,Low,10
+A4,No person,,2026-01-01,2027-01-01,In Progress,Low,10
+A5,No due date,Dev,2026-01-01,,In Progress,Low,10
+A6,Bad date,Eva,2026-01-01,2027-13-45,In Progress,Low,10
+A7,Late task,Farid,2026-01-01,2026-02-01,In Progress,Low,10
+A8,Bad status,Gita,2026-01-01,2027-01-01,Finished,Low,10
+A9,Bad priority,Hari,2026-01-01,2027-01-01,In Progress,Urgent,10
+A10,Too high,Ira,2026-01-01,2027-01-01,In Progress,Low,150
+A11,Too low,Jay,2026-01-01,2027-01-01,In Progress,Low,-5
+A12,Half done,Kia,2026-01-01,2027-01-01,Completed,Low,50
+A13,Started early,Lee,2026-01-01,2027-01-01,Not Started,Low,20
+A14,Twin one,Mia,2026-01-01,2027-01-01,In Progress,Low,10
+A14,Twin two,Nia,2026-01-01,2027-01-01,In Progress,Low,10
