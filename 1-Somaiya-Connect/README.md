@@ -141,9 +141,7 @@ questions in `tests/test_chatbot.py` for your files.
 1. Move both PDFs out of `documents` and refresh: a red message appears.
 2. Rename the `documents` folder and refresh: it reports the folder is missing.
 3. Put a text file renamed to `broken.pdf` inside: a warning appears, no crash.
-4. Restore everything and refresh.
+4. Restore everything and refresh
+## Project Demonstration
 
-## 7. Add the college logo
-
-Save an image as `assets/logo.png` and refresh. Use the official logo only if you
-have permission.
+[Watch Demo](https://drive.google.com/file/d/1J0mrDoqdb7byBayH_gCRROGGlEQdR65f/view?usp=drive_link)
