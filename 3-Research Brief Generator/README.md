@@ -143,3 +143,6 @@ Python, Streamlit, Pandas and ReportLab. No API keys, no paid services.
 
 ## Offline research guide
 The Research guide tab creates an editable, downloadable research outline. It is a rule-based template helper, not generative AI. It does not search the web, create statistics, or verify sources. The existing manual workflow and PDF export remain available without an API key.
+## Project Demonstration
+
+[Watch Research Brief Generator Demo](https://drive.google.com/file/d/1umCUQ1OFSi88DfjWEYDJ6ph12QZjH-s4/view?usp=drive_link)
