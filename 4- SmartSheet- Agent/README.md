@@ -231,3 +231,6 @@ Run the app, press `Windows + Shift + S`, and save these into `screenshots/`:
 - Custom rules editable from the interface.
 - Charts and history comparison between uploads.
 - Choosing which Excel sheet to analyse.
+## Project Demonstration
+
+[Watch SmartSheet -Agent Demo](https://drive.google.com/file/d/1ofHIgdYp8ikvSMnhID04ORKj2ET8QPHF/view?usp=drive_link)
