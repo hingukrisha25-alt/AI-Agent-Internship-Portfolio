@@ -46,3 +46,7 @@ The app also recognises common alternatives such as `Text`, `Comment`, `Feedback
 - Upload only reviews you are permitted to use.
 - Sentiment/theme detection is automated and may be inaccurate. A human should verify the review and every response before using it.
 - Response approval is maintained during the current app session. Download approved responses if you want to retain a record.
+## Project Demonstration
+
+[Watch ReviewSense AI Demo](https://drive.google.com/file/d/1EFXAtA5pNmuiFxldIVacwJUEv42bV64U/view?usp=drive_link)
+[Watch ReviewSense AI Demo](https://drive.google.com/file/d/1oj9CXwu6AnkhQ1Cm_qD9X_6dXK_VKuwi/view?usp=drive_link)
